@@ -1,0 +1,8 @@
+<resources>
+    <color name="pf_bg">#141214</color>
+    <style name="Theme.ProFit" parent="android:Theme.DeviceDefault.NoActionBar">
+        <item name="android:windowBackground">@color/pf_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+</resources>
